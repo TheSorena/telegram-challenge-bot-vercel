@@ -1,0 +1,10 @@
+{
+  "crons": [
+    { "path": "/api/run", "schedule": "* * * * *" }
+  ],
+  "functions": {
+    "api/run.py": {
+      "maxDuration": 60
+    }
+  }
+}
